@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AND</title>
+</head>
+<body>
+   <p id="one"></p>
+   <H2 id="TWO"></H2>
+   <I id="THREE"></I>
+   <script type="text/javascript">
+    //LOGICAL AND &&
+    document.getElementById("one").innerHTML = 
+     (true && true) + "<br>" +
+     (true && false) + "<br>"+
+     (3 == 3 && 4 == 4)+ "<br>"+
+    (3 > 5 && 6 > 4);
+   //LOGICAL OR ||
+    document.getElementById("TWO").innerHTML = 
+     (true || true) + "<br>" +
+     (true || false) + "<br>"+
+     (3 == 3 || 3 == 4)+ "<br>"+
+    (3 > 5 || 6 > 4);
+     //LOGICAL NOT !
+     document.getElementById("THREE").innerHTML = 
+     !(true) + "<br>" +
+     !(false) + "<br>"+
+     !(3 == 3)+ "<br>"+
+    !(3 >5);
+    //LOGICAL AND CONDITIONAL STATEMENT
+    if(3==3&&4==4){
+        alert("Hashim is a Genius")
+    };
+    if(3>2 && 2>3){
+        document.write("nothing to show")
+    };
+   </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>focus</title>
+</head>
+<body>
+  <p>Use the addEventListener() method to attach a "focus" event to an input element.</p>
+  Enter your name: <input type="text" id="fname">
+    <script type="text/javascript">
+document.getElementById("fname").addEventListener("focus", myFunction);
+function myFunction() {
+  document.getElementById("fname").style.backgroundColor = "red";
+}
+    </script>
+</body>
+</html>

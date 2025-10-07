@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>click</title>
+</head>
+<body>
+    <button id="btn">Click Me </button>
+    <button id="fanya">Finya Hapa</button>
+    <script type="text/javascript">
+        const btnn = document.getElementById("btn")
+        // The Block Of Codes Is Called Event Handler//
+        btnn.onclick = function () {
+            let x = "Good Morning, I am Learning js event";
+            alert (x);
+        };
+    const btn = document.getElementById("fanya");
+    btn.addEventListener("click", function(){
+        alert ("I am Learning EventListner");
+    });
+    </script>
+</body>
+</html>

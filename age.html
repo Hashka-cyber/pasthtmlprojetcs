@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Try It Yourself</title>
+</head>
+<body>
+  <form>
+    <label> How old are you? <input type="number" name="age" id="age"> </label>
+    <button type="button" id="submit"> Submit </button>
+  </form>
+
+  <script type="text/javascript">
+    document.getElementById("submit").addEventListener("click", function() {
+      const age = document.getElementById("age").value;
+      if (age > 18) {
+        alert("user is old enough to enter");
+      } else {
+        alert("user is NOT old enough to enter");    
+      }
+    });
+  </script>
+</body>
+</html>

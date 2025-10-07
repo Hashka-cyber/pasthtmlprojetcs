@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>blur</title>
+</head>
+<body>
+    <h1>HTML DOM Events</h1>
+<h2>The focusin and focusou
+  t Events</h2>
+<p>When you enter the input field, a function sets the background color to blue.</p>
+<p>When you leave the input field, a function removes the background color.</p>
+
+<form id="myForm">
+  <input type="text" id="blur">
+  <script type="text/javascript">
+    let x = document.getElementById("myForm");
+x.addEventListener("focusin", myFocusFunction);
+x.addEventListener("focusout", myBlurFunction);
+
+function myFocusFunction() {
+  document.getElementById("blur").style.backgroundColor = "blue";
+}
+
+function myBlurFunction() {
+  document.getElementById("blur").style.backgroundColor = "";  
+}
+  </script>
+</form>
+</body>
+</html>

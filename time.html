@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Try It Yourself</title>
+</head>
+<body>
+  <p id="demo"></p>
+
+  <script type="text/javascript">
+    function greetUser() {
+      const time = new Date().getHours();
+      if (time < 11) {
+        return "Good morning";
+      } else if (time < 18) {
+        return "Good day";
+      } else {
+        return "Good evening";
+      }
+    }
+    
+    document.getElementById("demo").innerHTML = greetUser();
+  </script>
+</body>
+</html>

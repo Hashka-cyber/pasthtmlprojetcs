@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Try It Yourself</title>
+</head>
+<body>
+  <p id="demo"></p>
+
+  <script type="text/javascript">
+    try {
+      throw "An error occurred, please fix it!";
+    } catch (err) {
+      document.getElementById("demo").innerHTML = err;
+    }
+  </script>
+</body>
+</html>

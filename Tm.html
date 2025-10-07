@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Booking System</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .travel-option {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+        .travel-option h3 {
+            margin-top: 0;
+        }
+        .book-button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+        .book-button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Explore Travel Options</h1>
+
+        <div id="travel-options">
+            </div>
+    </div>
+
+    <script>
+        const travelOptionsData = [
+            {
+                id: 1,
+                type: "Flight",
+                destination: "Nairobi to Mombasa",
+                date: "2025-06-10",
+                price: 150
+            },
+            {
+                id: 2,
+                type: "Hotel",
+                name: "Coastal Paradise Resort",
+                location: "Mombasa",
+                duration: "3 nights",
+                price: 250
+            },
+            {
+                id: 3,
+                type: "Safari",
+                name: "Masai Mara Adventure",
+                duration: "2 days",
+                price: 400
+            }
+        ];
+
+        const travelOptionsContainer = document.getElementById('travel-options');
+
+        function displayTravelOptions(options) {
+            travelOptionsContainer.innerHTML = ''; // Clear previous options
+            options.forEach(option => {
+                const optionDiv = document.createElement('div');
+                optionDiv.classList.add('travel-option');
+
+                let details = '';
+                if (option.type === 'Flight') {
+                    details = `<p><strong>Destination:</strong> ${option.destination}</p>
+                               <p><strong>Date:</strong> ${option.date}</p>`;
+                } else if (option.type === 'Hotel') {
+                    details = `<p><strong>Name:</strong> ${option.name}</p>
+                               <p><strong>Location:</strong> ${option.location}</p>
+                               <p><strong>Duration:</strong> ${option.duration}</p>`;
+                } else if (option.type === 'Safari') {
+                    details = `<p><strong>Name:</strong> ${option.name}</p>
+                               <p><strong>Duration:</strong> ${option.duration}</p>`;
+                }
+
+                optionDiv.innerHTML = `
+                    <h3>${option.type}: ${option.destination || option.name}</h3>
+                    ${details}
+                    <p><strong>Price:</strong> $${option.price}</p>
+                    <button class="book-button" onclick="bookNow(${option.id}, '${option.type}')">Book Now</button>
+                `;
+                travelOptionsContainer.appendChild(optionDiv);
+            });
+        }
+
+        function bookNow(id, type) {
+            alert(`Booking initiated for ${type} with ID: ${id}`);
+            // In a real application, you would handle the booking logic here,
+            // potentially storing booking information in localStorage or sending
+            // it to a backend server.
+        }
+
+        // Initial display of travel options
+        displayTravelOptions(travelOptionsData);
+    </script>
+</body>
+</html>
